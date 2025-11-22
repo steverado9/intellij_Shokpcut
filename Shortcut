@@ -1,0 +1,38 @@
+    Video 1
+Alt + Enter - to fix anything with errors and without errors.
+F2 - to jump to the next suggestion/error/warning.
+Alt + 1 - to open project window(side bar). and navigate using arrow keys.
+Esc - to put focus back on the editor after pressing Alt 1. and is used to close any pop up without applying changes.
+ctrl + E - to view recently opened files.
+ctrl + B - go to field declaration or class file.
+Alt + Ctrl + B - takes us to implementation.
+Alt + f7 - takes us where something is used.
+tap Ctrl twice - to run anything from anywhere.
+Ctrl + W or Ctrl + Shift + W - to Extend or shrink Selection.
+Ctrl + / - to comment and uncomment a line of code.
+Shift + Ctrl + / -to make block comment.
+Shift + Ctrl + Enter - to complete the code.
+Ctrl + Alt + L - format a file.
+Shift + Ctrl + Alt + L - select what you want to format.
+Shift + Ctrl + Alt + T - to refactor.
+Shift + Ctrl + A - find action(find shortcut).
+tap Shift twice - to search everywhere.
+
+    Video 2(install key promoter x plugin)
+Suppress alert for this shortcut - if you dont want notification from promoter x.
+open the plugin menu, to see all the notifications from promoter x
+double click in the menu to add and unadd to suppress alert.
+you can also snooze notifications
+
+    Video 3
+Ctrl + space - code completion.
+Ctrl + shift + Enter - to complete current statement.
+Alt + Enter - for quick fix.
+Alt + Insert - Generate code.
+Shift + F6 - to rename things
+Ctrl + Alt + L - format code.
+Ctrl + Alt + v - create variable
+Ctrl + Alt + F - create field.
+Ctrl + Alt + p - create parameter.
+Ctrl + Alt + M - create method
+f2 - Jump through errors
